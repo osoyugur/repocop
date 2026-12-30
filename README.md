@@ -32,3 +32,7 @@ Clone the repository you want to check, but don't open it in Claude Code yet. St
 ## Limits
 
 These are instructions that Claude follows, not a sandbox. A clean report means nothing was found in what was checked; it doesn't prove a repository is safe.
+
+## License
+
+[MIT](LICENSE)
